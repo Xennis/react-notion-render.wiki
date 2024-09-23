@@ -7,4 +7,4 @@
 
 # Update dependencies
 
-In root, the packages and the examples execute: `pnpm up --latest`
+In root, the packages and the examples execute: `pnpm update --latest`
